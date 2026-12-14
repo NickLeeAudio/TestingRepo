@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cyavd3rca76g6"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
+
+[sub_resource type="Environment" id="Environment_0xm2m"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+glow_enabled = true
+
+[node name="Main" type="Node3D" unique_id=1906227766]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=997475619]
+environment = SubResource("Environment_0xm2m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1144999163]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=118897223]
+transform = Transform3D(5.787172, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+size = Vector3(2.953125, 0.12988281, 15.342773)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGBox3D" unique_id=1756814762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4560547, 1.2827573, 0)
+size = Vector3(0.087890625, 2.480957, 5.1396484)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D" unique_id=1368176405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014373763, 1.2827573, -2.3417969)
+size = Vector3(0.97125244, 2.480957, 0.4560547)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGBox3D" unique_id=633556966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44322628, 1.2827573, 0)
+size = Vector3(0.087890625, 2.480957, 5.1396484)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGBox3D" unique_id=320239209]
+transform = Transform3D(0.98075753, 0.195231, 0, -0.19523099, 0.9807573, 0, 0, 0, 1, -0.32526106, 3.2061832, 0)
+size = Vector3(0.087890625, 2.952942, 5.1396484)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGBox3D" unique_id=177133776]
+transform = Transform3D(-0.9807554, -0.19523056, 0.0021656535, -0.19523096, 0.9807572, 0, -0.002123978, -0.00042280275, -0.9999975, 0.29445562, 3.2068417, -4.4140877e-05)
+size = Vector3(0.087890625, 2.9542847, 5.1396484)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=614065934]
+transform = Transform3D(1, 0, 0, 0, 0.82953817, 0.55845, 0, -0.55845, 0.82953817, 0, 3.8772392, 5.8966055)
